@@ -1,0 +1,21 @@
+# Claude's workspace for Spacecraft-3D
+
+This folder holds the planning and working records. The simulator's own code will live outside it.
+
+| File | What it is |
+|---|---|
+| [`PROJECT-PLAN.md`](PROJECT-PLAN.md) | The whole plan: what will be built, in what order, and why |
+| [`design/ui-ux-design.html`](design/ui-ux-design.html) | The interface design; open it in any browser, no internet needed |
+| [`PROGRESS.md`](PROGRESS.md) | Where the work stands, decisions taken, and what awaits approval |
+
+## How we work
+
+1. The order is Stage, Task, sub-task, sub-sub-task. One Task is in hand at a time.
+2. Claude stops at the end of every Task and shows the result. The next Task begins only after Serajus approves.
+3. Before a Task begins, its sub-tasks are confirmed in the plan. If the plan proves wrong, the plan is changed first, and the change is recorded in `PROGRESS.md`.
+4. The browser version comes first. Installable packages (`.deb`, `.rpm`, `.apk`) belong to the last stage.
+5. Nothing measured, imagined or invented is passed off as something else. Every physical constant in the code carries its source.
+
+## Beginning a new session
+
+Read `PROGRESS.md` first, then the current stage in `PROJECT-PLAN.md`. Consult the design file before building any screen.
