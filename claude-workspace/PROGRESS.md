@@ -51,5 +51,5 @@ All by Serajus, 29 December 2026:
 ## Known obstacles
 
 - The NASA, JPL and USGS data sites were at first closed to the cloud environment; Serajus opened them on 29 December 2026, and downloads from them now work.
-- The living sky has been tested only on software graphics, never on a real graphics chip; its smoothness on the laptop is unknown.
+- Serajus confirmed on 29 December 2026 that the living sky opens and works on the laptop. Its smoothness there has not been measured; Task 1.2 does so.
 - The laptop's graphics hardware is unknown. Task 1.2 measures it.
