@@ -1,6 +1,6 @@
 # Claude's workspace for Spacecraft-3D
 
-This folder holds the planning and working records. The simulator's own code will live outside it.
+This folder holds the planning and working records. The simulator's own code lives outside it, in `src/`.
 
 | File | What it is |
 |---|---|

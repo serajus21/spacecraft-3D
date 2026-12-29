@@ -1,14 +1,14 @@
 # Progress
 
-**Now:** Stage 0 is complete. Serajus has approved the plan, the decisions and the whole interface design, including the reshaped ship and the inner pages.
-**Next:** Stage 1, Task 1.1 (the skeleton), in a new session. Serajus has given the word. No simulator code exists yet.
+**Now:** Stage 1, Task 1.1 (the skeleton) is built and awaits Serajus's approval. Open `play/index.html`: the ship's ring should be turning.
+**Next:** after approval, Task 1.2, which measures the laptop.
 
 ## Stages
 
 | Stage | State |
 |---|---|
 | 0. Plan and interface design | Complete, approved 29 December 2026 |
-| 1. Foundations | Not started |
+| 1. Foundations | In hand: 1.1 built, awaiting approval |
 | 2. The true sky | Not started |
 | 3. Aboard the ship | Not started |
 | 4. Flight | Not started |
@@ -49,6 +49,8 @@ All by Serajus, 29 December 2026:
 | 29 December 2026 | Dark first page and freezing repaired; the rules "Never dark, never stuck" added | Serajus reported the fault; Claude had seen a sign of it in testing and wrongly dismissed it |
 | 29 December 2026 | "Your time during a voyage" added, with 4.6.5 to 4.6.7 and 6.6 | D9. The plan had not promised a halt or a spacewalk in mid-voyage |
 | 29 December 2026 | The imaginary engine and other rejected choices removed | D1 to D5 are settled |
+| 29 December 2026 | Task 1.1: delivery settled as one file, `play/index.html`, opened by double-click | Nothing to install. Browsers refuse to load separate files from a page opened from the disk, so when the planet maps arrive in Stage 2 this must be revisited, probably with a small local server |
+| 29 December 2026 | Rapier and `astronomy-engine` not yet installed | Each will be added, at a pinned version, in the Task that first uses it |
 
 ## Known obstacles
 

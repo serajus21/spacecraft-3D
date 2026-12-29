@@ -1,0 +1,7 @@
+{
+  // The simulation is checked a second time, without the browser's own types.
+  // Any use of the screen, the keyboard or the page from here is then an error.
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "lib": ["ES2023"], "types": [] },
+  "include": ["."]
+}

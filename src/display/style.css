@@ -1,0 +1,11 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #000; color: #fff; }
+
+/* The still picture is there from the first instant. The living view is laid over it once drawn. */
+body { background: #000 url('../drawing/first-picture.jpg') center / contain no-repeat; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; opacity: 0; }
+canvas.drawn { opacity: 1; }
+
+#notice {
+  position: fixed; inset: auto 0 4vh; margin: 0; padding: 0 6vw;
+  text-align: center; font: 16px/1.45 system-ui, sans-serif; text-shadow: 0 1px 3px #000;
+}
