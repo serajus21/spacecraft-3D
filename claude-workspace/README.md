@@ -8,6 +8,7 @@ This folder holds the planning and working records. The simulator's own code liv
 | [`design/ui-ux-design.html`](design/ui-ux-design.html) | The interface design, as a full-screen clickable picture; open it in Chrome, no internet needed |
 | [`design/DESIGN-RULES.md`](design/DESIGN-RULES.md) | The rules behind the design: full screen, words on call, travelling, controls, sound, colours |
 | [`PROGRESS.md`](PROGRESS.md) | Where the work stands, decisions taken, and what awaits approval |
+| [`CONTINUATION.md`](CONTINUATION.md) | What a new session on Serajus's own computer needs to know |
 
 ## How we work
 
