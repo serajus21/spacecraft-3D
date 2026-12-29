@@ -107,6 +107,7 @@ It is built for weightlessness and would collapse under its own weight.
 | D6 | The shape of the interface | One full screen that never scrolls; everything reached from the first screen |
 | D7 | Words on the screen | Hidden by default, plentiful when called for |
 | D8 | Freedom | An open world: go anywhere, at any time, in any order |
+| D9 | Who flies the ship? | Serajus does. The co-pilot takes over whenever Serajus leaves the seat. The voyage may be halted anywhere, and a spacewalk begun there |
 
 ---
 
@@ -207,6 +208,28 @@ Travelling is the heart of the experience, so I state plainly what you will see.
 3. **Arrival.** A spark ahead becomes a disc, then a world with clouds, craters or rings. Time slows by itself so that you miss nothing.
 
 **One truth to know beforehand.** The stars will not streak past, as they do in films. The nearest is so remote that crossing the whole solar system scarcely shifts it. Space between the worlds is still. The beauty must therefore come from light, from the ship, from the true Milky Way, and from the worlds drifting and growing, and that is where I shall spend the effort.
+
+### Your time during a voyage
+
+A voyage is played, not watched. Suppose Mars is to take ten minutes: 259 days pass about 37,300 times faster than life.
+
+| When | What you do |
+|---|---|
+| Departure, in real time | You take the helm, turn the ship, light the engine and hold her on course |
+| The long coast, in quickened time | You leave the seat and the co-pilot takes over. Walk, float, look through the windows, tend the garden, use the telescope, make repairs |
+| Whenever you wish | Return to the seat and fly by hand, or press one key and time falls to its natural pace |
+| Something appears | The co-pilot tells you quietly. Look, ignore it, or change course to visit it |
+| Arrival, in real time | You take the helm again and brake into orbit, or ask the co-pilot to do so |
+
+The rules:
+
+1. **The helm is yours.** Sit down and you have control; stand up and the co-pilot holds the course. No menu lies between.
+2. **You always move at natural speed.** Only the voyage and the sky outside are quickened. This is a liberty taken for the sake of play.
+3. **Hand flying brings natural time.** At 37,300 times life, one second at the controls would be more than ten hours of flight.
+4. **You may halt anywhere.** Time returns to its natural pace, you put on the suit, tie the rope and go out. Your ten minutes wait for you.
+5. **A halt is not a standstill.** With the engine off, the ship coasts for ever and needs no fuel to do so. You step out at the same speed as she has, so you float beside her as if both were still. No braking is needed for a spacewalk.
+6. **A visit costs fuel.** To stay beside an asteroid you must match its speed. The planner shows the price and the new arrival date before you decide.
+7. **Encounters are honest.** Asteroids and comets stand where the catalogues place them, and real space is nearly empty. "Honest" shows only what is truly there. "Lively" brings more to meet on the way, and is marked as fiction.
 
 ### The open world
 
@@ -367,9 +390,9 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
 - **4.3 Falling:** 4.3.1 gravity of Sun, planets and moons · 4.3.2 a method of calculation that does not slowly invent energy · 4.3.3 orbits predicted and drawn
 - **4.4 Planning a voyage:** 4.4.1 least-energy routes and departure dates · 4.4.2 faster routes at greater cost · 4.4.3 the planner screen
 - **4.5 Help at the helm:** 4.5.1 passenger · 4.5.2 co-pilot · 4.5.3 pilot
-- **4.6 Living through a voyage:** 4.6.1 departure, long quiet, arrival, as described in section 5 · 4.6.2 three cameras: window, aboard, outside · 4.6.3 compressed time while you walk about · 4.6.4 slowing itself before events
+- **4.6 Living through a voyage:** 4.6.1 departure, long quiet, arrival, as described in section 5 · 4.6.2 three cameras: window, aboard, outside · 4.6.3 compressed time while you walk about · 4.6.4 slowing itself before events · 4.6.5 the helm passes between you and the co-pilot as you sit or stand · 4.6.6 halt anywhere, then resume · 4.6.7 sightings, and changing course to visit one
 
-**Done when:** you travel from Earth to lunar orbit in each of the three levels of help, and the tests show energy conserved to a stated tolerance.
+**Done when:** you travel from Earth to lunar orbit in each of the three levels of help, leave and retake the helm on the way, halt and resume, and the tests show energy conserved to a stated tolerance.
 
 ### Stage 5. First footsteps: the Moon (large). Milestone B
 
@@ -388,6 +411,7 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
 - **6.3 The rope:** 6.3.1 a true rope of linked points · 6.3.2 slack, taut, rebounding, catching on the hull · 6.3.3 clipping, reeling in
 - **6.4 Purpose:** 6.4.1 inspect the hull · 6.4.2 replace a part · 6.4.3 simply look
 - **6.5 If you drift away:** 6.5.1 the ship comes for you
+- **6.6 A spacewalk in mid-voyage:** 6.6.1 halt between the worlds, go out, return, and resume the course
 
 **Done when:** you may leave, work, become entangled, free yourself and return, and the rope never behaves absurdly.
 

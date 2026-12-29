@@ -33,6 +33,7 @@ All by Serajus, 29 December 2026:
 - D1 to D5 as fixed in section 3 of the plan. The ship is the *Insaloft Spravel*.
 - D6: one full screen that never scrolls; everything reached from the first screen, as in *GTA: San Andreas* or *DLS 26*.
 - Claude may write directly to the `main` branch.
+- D9: Serajus flies the ship; the co-pilot takes over when the seat is left; the voyage may be halted anywhere for a spacewalk.
 - D8: an open world in the spirit of *GTA: San Andreas*, set in space. Its rules are in section 5 of the plan.
 - D7: views and travelling matter most. Words are plentiful, but appear only when called for.
 
@@ -46,6 +47,7 @@ All by Serajus, 29 December 2026:
 | 29 December 2026 | Ship reshaped; all inner pages rebuilt on the living sky, without cards | The round tanks looked odd, and the inner pages did not match the first |
 | 29 December 2026 | The open world added: rules, 1.3.4 and 9.8 | D8 |
 | 29 December 2026 | Dark first page and freezing repaired; the rules "Never dark, never stuck" added | Serajus reported the fault; Claude had seen a sign of it in testing and wrongly dismissed it |
+| 29 December 2026 | "Your time during a voyage" added, with 4.6.5 to 4.6.7 and 6.6 | D9. The plan had not promised a halt or a spacewalk in mid-voyage |
 | 29 December 2026 | The imaginary engine and other rejected choices removed | D1 to D5 are settled |
 
 ## Known obstacles
