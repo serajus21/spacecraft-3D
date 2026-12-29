@@ -1,13 +1,13 @@
 # Progress
 
-**Now:** the plan and the interface design await approval. No simulator code exists yet.
-**Next, once approved:** Stage 1, Task 1.1.
+**Now:** the plan is approved and the decisions are fixed. The interface design was recast at Serajus's request as one full screen, with words hidden until called; Serajus has yet to see that revision.
+**Next:** Stage 1, Task 1.1 (the skeleton), in a new session, on Serajus's word. No simulator code exists yet.
 
 ## Stages
 
 | Stage | State |
 |---|---|
-| 0. Plan and interface design | Submitted 29 December 2026, awaiting approval |
+| 0. Plan and interface design | Plan approved 29 December 2026; revised design shown the same day |
 | 1. Foundations | Not started |
 | 2. The true sky | Not started |
 | 3. Aboard the ship | Not started |
@@ -24,21 +24,23 @@
 
 ## Decisions
 
-Decided by Serajus:
+All by Serajus, 29 December 2026:
 
 - A detailed, realistic, game-like 3D simulator of a spacecraft and the solar system, made for learning.
 - Browser first; `.apk`, `.rpm` and `.deb` afterwards.
 - Work proceeds step by step, with approval at every stage.
+- All ten agreements in section 2 of the plan.
+- D1 to D5 as fixed in section 3 of the plan. The ship is the *Insaloft Spravel*.
+- D6: one full screen that never scrolls; everything reached from the first screen, as in *GTA: San Andreas* or *DLS 26*.
+- D7: views and travelling matter most. Words are plentiful, but appear only when called for.
 
-Awaiting Serajus (D1 to D5 are explained in section 3 of the plan; the recommended choice applies if the plan is simply approved):
+## Changes to the plan
 
-| | Question | Recommended |
+| Date | Change | Why |
 |---|---|---|
-| D1 | How do long voyages pass? | True routes, compressed time |
-| D2 | Alone, or with companions? | Alone with the ship's voice at first; companions in Stage 11 |
-| D3 | Which view? | Both, changed with one key |
-| D4 | How real should it look? | Realistic, within what the laptop can draw |
-| D5 | What is the ship called? | "Wayfarer", until a name is chosen |
+| 29 December 2026 | Free flight (2.6) and the milestone "First Sight" added to Stage 2 | Serajus's chief concern is the sight of travelling; this brings it forward from Stage 4 |
+| 29 December 2026 | Task 1.4 enlarged: full screen, words on call, a test against scrolling | D6 and D7 |
+| 29 December 2026 | The imaginary engine and other rejected choices removed | D1 to D5 are settled |
 
 ## Known obstacles
 

@@ -5,7 +5,8 @@ This folder holds the planning and working records. The simulator's own code wil
 | File | What it is |
 |---|---|
 | [`PROJECT-PLAN.md`](PROJECT-PLAN.md) | The whole plan: what will be built, in what order, and why |
-| [`design/ui-ux-design.html`](design/ui-ux-design.html) | The interface design; open it in any browser, no internet needed |
+| [`design/ui-ux-design.html`](design/ui-ux-design.html) | The interface design, as a full-screen clickable picture; open it in Chrome, no internet needed |
+| [`design/DESIGN-RULES.md`](design/DESIGN-RULES.md) | The rules behind the design: full screen, words on call, travelling, controls, sound, colours |
 | [`PROGRESS.md`](PROGRESS.md) | Where the work stands, decisions taken, and what awaits approval |
 
 ## How we work
@@ -18,4 +19,4 @@ This folder holds the planning and working records. The simulator's own code wil
 
 ## Beginning a new session
 
-Read `PROGRESS.md` first, then the current stage in `PROJECT-PLAN.md`. Consult the design file before building any screen.
+Read `PROGRESS.md` first, then the current stage in `PROJECT-PLAN.md`. Consult the design and its rules before building any screen.

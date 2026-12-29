@@ -1,18 +1,18 @@
 # Spacecraft-3D: project plan
 
-Version 1, 29 December 2026. For approval.
+Version 2, 29 December 2026. Approved by Serajus, with the decisions in section 3 now fixed.
 
-**In one sentence:** you live aboard a spacecraft in your browser, sail it through the real solar system on real dates, step outside on a rope, and walk on other worlds, while every force you feel can be opened and understood.
+**In one sentence:** you live aboard the *Insaloft Spravel* in your browser, sail her through the real solar system on real dates, step outside on a rope, and walk on other worlds, while every force you feel can be opened and understood.
 
-The companion document is the [interface design](design/ui-ux-design.html).
+The companions are the [interface design](design/ui-ux-design.html), to be opened in full screen, and the [design rules](design/DESIGN-RULES.md).
 
 **Contents**
 
 1. What you asked for, and where it is
-2. Where reality sets limits, and what I propose
-3. Five decisions for you
+2. Where reality sets limits, and what we agreed
+3. Decisions, now fixed
 4. The ship
-5. Where you may stand, and what carries you there
+5. Where you may stand, what carries you there, and how travelling will look
 6. How it will be built
 7. The stages
 8. What you will learn at each stage
@@ -33,88 +33,82 @@ The companion document is the [interface design](design/ui-ux-design.html).
 | Gentle, peaceful sound, and fitting effects | Begins in Stage 3, completed in Stage 7 |
 | Suitable vehicles for each world | Stage 5 (lander), Stage 8 (rover, rotorcraft), Stage 9 (airship, hopper) |
 | Collisions and debris storms | Stage 10 |
+| Splendid views, and above all the sight of travelling | Stage 2 (first free flight), Stage 4 (the voyage), Stage 12 (finish) |
+| One full screen, no scrolling, all reached from the first screen | Stage 1, and a test for every screen after it |
+| Words only when called for | Stage 1, and a rule for every screen after it |
 | Learning throughout | "Why?" cards from Stage 1; completed in Stage 11 |
 | Later: `.deb`, `.rpm`, `.apk` | Stage 13 |
 
-There are three milestones, each a complete experience in itself:
+There are four milestones, each a complete experience in itself:
 
+- **First Sight (end of Stage 2):** you glide freely through the true solar system, from Earth past Mars to the rings of Saturn. There is no ship yet, only the view.
 - **Milestone A (end of Stage 4):** you walk about the ship while it carries you from Earth to an orbit around the Moon.
 - **Milestone B (end of Stage 5):** you land on the Moon, walk, and return home. *If the project stopped here, it would already be worth having.*
 - **Milestone C (end of Stage 8):** you voyage to Mars and drive across it.
 
 ---
 
-## 2. Where reality sets limits, and what I propose
+## 2. Where reality sets limits, and what we agreed
 
 You asked me to cover the gaps in your requirements. These are the places where the wish and the physical world disagree.
 
 **1. Space is far too large to cross in real time.**
 The least-energy route to Mars takes 259 days; to Neptune, 30.6 years.
-*Proposal:* the route and the calendar stay true, and time is compressed. You choose to live the Mars voyage in, say, six minutes (62,160 times faster), or go straight to arrival.
+*Agreed:* the route and the calendar stay true, and time is compressed. You choose to live the Mars voyage in, say, six minutes (62,160 times faster), or go straight to arrival.
 
 **2. Without thrust or spin, nobody can walk in a spacecraft.**
 A coasting ship and everyone in it fall together, so there is no floor to press against.
-*Proposal:* the ship has a turning ring in which you walk, and a still centre in which you float. You experience both.
+*Agreed:* the ship has a turning ring in which you walk, and a still centre in which you float. You experience both.
 
 **3. Some worlds have no ground.**
 Jupiter, Saturn, Uranus and Neptune are fluid to great depth, and the Sun has no surface to stand on.
-*Proposal:* you descend into their clouds in an airship and stand on its open deck in a suit. The Sun you pass at a distance.
+*Agreed:* you descend into their clouds in an airship and stand on its open deck in a suit. The Sun you pass at a distance.
 
 **4. Some worlds would kill a suited person.**
 Venus is about 464 °C at the ground, with about 92 times Earth's surface pressure. The Soviet lander Venera 13 endured 127 minutes there. On Jupiter's moon Europa, the European Space Agency says radiation would be lethal to an astronaut within hours.
-*Proposal:* two ways to visit. *Honest* uses a shielded vehicle and a time limit. *Free exploration* lets you walk anywhere in an imaginary indestructible suit, plainly marked as fiction.
+*Agreed:* two ways to visit. *Honest* uses a shielded vehicle and a time limit. *Free exploration* lets you walk anywhere in an imaginary indestructible suit, plainly marked as fiction.
 
 **5. On tiny worlds, running would launch you.**
 Gravity on Mars's moon Phobos is about 0.0058 m/s², some 1,700 times weaker than Earth's.
-*Proposal:* there you pull yourself along anchored lines, or ride the hopper.
+*Agreed:* there you pull yourself along anchored lines, or ride the hopper.
 
 **6. There is no sound in a vacuum.**
-*Proposal:* the default is true silence outside, broken only by what reaches you through your suit and your touch. "Softened" and "Cinema" sound are available in the settings.
+*Agreed:* the default is true silence outside, broken only by what reaches you through your suit and your touch. "Softened" and "Cinema" sound are available in the settings.
 
 **7. The asteroid belt is not a storm of rocks.**
 Published estimates of the average distance between kilometre-sized asteroids run from a few hundred thousand to several million kilometres.
-*Proposal:* debris storms occur where they truly may: broken satellites in low Earth orbit, the dust around a comet, the plane of Saturn's rings. Mars gives you dust storms. A separate "what if" scenario offers the dense storm of the cinema.
+*Agreed:* debris storms occur where they truly may: broken satellites in low Earth orbit, the dust around a comet, the plane of Saturn's rings. Mars gives you dust storms. A separate "what if" scenario offers the dense storm of the cinema.
 
 **8. Nobody has mapped every world closely.**
 The Moon is measured at 118 m between points and Mars at 463 m or finer. Many outer moons were photographed once, in part, by a passing probe.
-*Proposal:* measured shape wherever it exists, invented detail below that, and a panel on landing that tells you which is which. You may land anywhere; a few regions of each major world receive the finest measured data.
+*Agreed:* measured shape wherever it exists, invented detail below that, and a panel on landing that tells you which is which. You may land anywhere; a few regions of each major world receive the finest measured data.
 
 **9. The great ship cannot land.**
 It is built for weightlessness and would collapse under its own weight.
-*Proposal:* it stays in orbit, and a lander takes you down. This is also how Apollo did it.
+*Agreed:* it stays in orbit, and a lander takes you down. This is also how Apollo did it.
 
 **10. A browser on a laptop with 8 GB of memory is a modest machine.**
-*Proposal:* we measure your laptop in the first stage, and let the measurement decide how much detail to draw. Section 6 gives the limits.
+*Agreed:* we measure your laptop in the first stage, and let the measurement decide how much detail to draw. Section 6 gives the limits.
 
 **Left out on purpose:** other stars, multiplayer, alien life, combat, and detailed cities on Earth. Any may be reconsidered after Milestone C.
 
 ---
 
-## 3. Five decisions for you
+## 3. Decisions, now fixed
 
-If you simply approve the plan, I shall take the recommended choice in each case.
-
-**D1. How do long voyages pass?**
-- *True routes, compressed time* **(recommended).** Real physics throughout. The date moves on by months or years.
-- *An imaginary engine* that pushes at Earth gravity all the way, turning round at the midpoint. Mars takes about 2 days and Neptune about 15. The physics of motion remains right, but no such engine exists, and the ship's ring would have to be redesigned. It could be added later as an option.
-
-**D2. Alone, or with companions?**
-- *Alone with the ship's voice at first, companions in Stage 11* **(recommended).** Believable people are among the hardest things to make.
-- *Companions from the beginning.* Stage 3 becomes much larger.
-
-**D3. Through your own eyes, or watching yourself?**
-- *Both, changed with one key* **(recommended).**
-- *One only.* Less work, but you lose either the closeness or the sight of yourself in the world.
-
-**D4. How real should it look?**
-- *Realistic, as far as your laptop allows* **(recommended).**
-- *Simplified and painterly.* Runs faster, but gives less of the feeling of being there.
-
-**D5. What is the ship called?** I have written "Wayfarer" as a placeholder. The honour of naming the ship is yours.
+| | Question | Decided by Serajus, 29 December 2026 |
+|---|---|---|
+| D1 | How do long voyages pass? | True routes and true dates, in compressed time |
+| D2 | Alone, or with companions? | Alone with the ship's voice at first; companions arrive in Stage 11 |
+| D3 | Which view? | Both your own eyes and watching yourself, changed with one key |
+| D4 | How real should it look? | Realistic, as far as the laptop allows |
+| D5 | The ship's name | ***Insaloft Spravel*** |
+| D6 | The shape of the interface | One full screen that never scrolls; everything reached from the first screen |
+| D7 | Words on the screen | Hidden by default, plentiful when called for |
 
 ---
 
-## 4. The ship
+## 4. The ship: *Insaloft Spravel*
 
 ```
                          ring (you walk on the inside of its rim)
@@ -154,7 +148,7 @@ Earth gravity at the same rate would need a radius of 55.9 m, a far heavier ship
 
 ---
 
-## 5. Where you may stand, and what carries you there
+## 5. Where you may stand, what carries you there, and how travelling will look
 
 There are five vehicle families. **Lander:** rockets, for solid ground. **Rover:** wheels, a sealed cabin. **Rotorcraft:** needs air. **Airship:** needs thick air. **Hopper:** small jumps, for feeble gravity.
 
@@ -201,6 +195,16 @@ A suit's weight and stiffness will reduce these figures; the simulator will show
 | Uranus | 16.0 years | 2.5 hours |
 | Neptune | 30.6 years | 4.0 hours |
 | Pluto | 45.5 years | 5.3 hours |
+
+### How travelling will look
+
+Travelling is the heart of the experience, so I state plainly what you will see.
+
+1. **Departure.** The engine lights. Earth fills the windows, then curves, then becomes a globe.
+2. **The long quiet.** Time quickens. Earth and Moon draw together into one bright point. The ring turns, sunlight creeps across the hull, and the Sun slowly dwindles or swells. You may watch from outside, from a window, or go about your day aboard.
+3. **Arrival.** A spark ahead becomes a disc, then a world with clouds, craters or rings. Time slows by itself so that you miss nothing.
+
+**One truth to know beforehand.** The stars will not streak past, as they do in films. The nearest is so remote that crossing the whole solar system scarcely shifts it. Space between the worlds is still. The beauty must therefore come from light, from the ship, from the true Milky Way, and from the worlds drifting and growing, and that is where I shall spend the effort.
 
 ---
 
@@ -252,7 +256,8 @@ These are my starting targets, to be corrected by the measurements of Task 1.2.
 
 | | Target |
 |---|---|
-| Smoothness | At least 30 pictures a second at 1280 × 720 on ordinary built-in graphics |
+| Smoothness | At least 30 pictures a second on ordinary built-in graphics. The view fills the screen; if need be it is drawn at 1280 × 720 and enlarged, while words stay sharp |
+| Fit | No scrolling at any of the five screen shapes in the design rules, checked by an automatic test |
 | Memory | Under 1.2 GB for the browser tab |
 | First download | Under 15 MB |
 | Each further world | Under 40 MB, fetched as you approach |
@@ -286,11 +291,14 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
   - 1.3.2 Input: a) keyboard and mouse, b) changeable keys, c) gamepad
   - 1.3.3 Saving: a) save and restore, b) export to a file you keep
 - **1.4 The interface shell**
-  - 1.4.1 a) title screen, b) settings, c) three display levels, d) first "Why?" card, all as in the design
+  - 1.4.1 The first screen: a) fills the display at every shape, b) enters full screen on the first click, c) seven doors to everything else
+  - 1.4.2 Words on call: a) quiet by default, b) readings with `Tab`, c) explanation with `H`
+  - 1.4.3 Settings in five tabs: a) built, b) saved
+  - 1.4.4 An automatic test that no screen ever scrolls or spills over
 
-**Done when:** the title screen runs on your laptop, a cube obeys your keys, and your laptop's figures are written in the plan.
+**Done when:** the first screen fills your laptop's display with nothing to scroll, a cube obeys your keys, and your laptop's figures are written in the plan.
 
-### Stage 2. The true sky (medium)
+### Stage 2. The true sky (medium). First Sight
 
 *The solar system at its true size, on today's date.*
 
@@ -305,9 +313,12 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
   - 2.3.2 Stars: a) real catalogue, b) true brightness and colour, c) the Milky Way
   - 2.3.3 Sunlight that weakens with distance, as it must
 - **2.4 Time:** 2.4.1 a) pause, b) real time to years per second, c) jump to a date
-- **2.5 The map:** 2.5.1 a) orbits, b) choose a body, c) read its facts and their sources
+- **2.5 The map:** 2.5.1 a) orbits, b) choose a body, c) its facts and their sources, on call
+- **2.6 Free flight**
+  - 2.6.1 a) glide anywhere, slowly or swiftly, b) choose a world and be carried to it, c) the world grows from a spark to a globe
+  - 2.6.2 a) photographs, b) the thin line of progress, c) not one word on the screen unless called
 
-**Done when:** the sky matches a trusted planetarium program (I suggest Stellarium, which is packaged for Debian) for a date you choose.
+**Done when:** you have glided from Earth to Saturn and thought it beautiful, and the sky matches a trusted planetarium program (I suggest Stellarium, which is packaged for Debian) for a date you choose.
 
 ### Stage 3. Aboard the ship (large)
 
@@ -340,7 +351,7 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
 - **4.3 Falling:** 4.3.1 gravity of Sun, planets and moons · 4.3.2 a method of calculation that does not slowly invent energy · 4.3.3 orbits predicted and drawn
 - **4.4 Planning a voyage:** 4.4.1 least-energy routes and departure dates · 4.4.2 faster routes at greater cost · 4.4.3 the planner screen
 - **4.5 Help at the helm:** 4.5.1 passenger · 4.5.2 co-pilot · 4.5.3 pilot
-- **4.6 Living through a voyage:** 4.6.1 compressed time while you walk about · 4.6.2 slowing itself before events · 4.6.3 arrival
+- **4.6 Living through a voyage:** 4.6.1 departure, long quiet, arrival, as described in section 5 · 4.6.2 three cameras: window, aboard, outside · 4.6.3 compressed time while you walk about · 4.6.4 slowing itself before events
 
 **Done when:** you travel from Earth to lunar orbit in each of the three levels of help, and the tests show energy conserved to a stated tolerance.
 
@@ -414,14 +425,14 @@ Worlds are made by family, so that each new one is mostly data. Each Task ends w
 - **11.1 "Why?" everywhere:** picture, words, formula, then the code itself
 - **11.2 Logbook:** where you have been, what you measured, your own notes
 - **11.3 The laboratory:** change gravity, mass or spin, and watch
-- **11.4 Companions:** a small crew with duties, habits and courteous conversation
+- **11.4 Companions (decision D2):** a small crew with duties, habits and courteous conversation
 - **11.5 Your own hardware:** an ESP32 with a motion sensor, steering the ship
 
 **Done when:** you can explain to another person, from the logbook alone, how you reached Saturn.
 
 ### Stage 12. Finish (medium)
 
-- **12.1** Finer detail for ship, suit and vehicles
+- **12.1** Finer detail for ship, suit, vehicles and light
 - **12.2** Speed and memory
 - **12.3** Comfort: motion sickness, text size, captions, one-handed play
 - **12.4** A gentle first hour for a newcomer
@@ -461,7 +472,7 @@ The bench projects are optional companions, each small enough for an Arduino, AT
 | Risk | What I shall do |
 |---|---|
 | The laptop cannot draw what we wish | Measure first (1.2); three picture levels; every stage tested on yours, not only on mine |
-| The project is large and might never be finished | Milestones A, B and C are each complete in themselves |
+| The project is large and might never be finished | First Sight and Milestones A, B and C are each complete in themselves |
 | Ground that is unbroken from orbit to boot is difficult | It is attempted on one world, the Moon, before any other |
 | Convincing people and movement are difficult without artists | A simple, well-proportioned figure first; freely licensed movements where they suit |
 | Data with awkward licences | NASA material is generally free of copyright in the United States, with exceptions, so each item is checked. The finer 200 m Mars map (11 GB) includes European data under a share-alike licence, so I shall use the 463 m NASA map (2 GB), which is in the public domain, unless we decide otherwise |

@@ -1,0 +1,106 @@
+# Design rules
+
+The look is in [`ui-ux-design.html`](ui-ux-design.html): open it in Chrome and press the full-screen button. This file holds the rules behind it. Where the two disagree, this file wins and the picture is corrected.
+
+## The two rules that govern all others (set by Serajus, 29 December 2026)
+
+1. **One screen, never a page.** The simulator fills the display from edge to edge. Nothing scrolls, in any direction, on any screen. Everything is reached from the first screen, and one goes deeper from there, as in *GTA: San Andreas* or *Dream League Soccer*.
+2. **The view comes first; words come when called.** Every scene opens with no text upon it. The knowledge is all there, as deep as one wishes, but it appears only on request and leaves on request.
+
+The rest follow:
+
+3. **Honest about reality.** What is measured, imagined or invented is marked as such, in the words behind `H`.
+4. **One key, one meaning,** whether you walk, float, fly or drive.
+5. **Peace first.** Nothing flashes, ever. Nothing shouts unless life is in danger.
+
+## Filling the screen
+
+- All sizes derive from one unit: a hundredth of the largest 16:9 picture that fits the window. Scenes fill the remainder at the sides or above and below, so there are no black bars.
+- Tested shapes: 1366 × 768, 1024 × 768, 2560 × 1080, a phone held sideways (844 × 390), and a narrow side panel (720 × 900). A new screen must pass all five without scrolling or spilling over.
+- If a list will not fit, it is divided into tabs or steps. It is never made to scroll.
+- **A browser's restriction:** a page may enter full screen only after a click or key press. The simulator therefore does so when "Continue" or "New voyage" is chosen.
+- **Another:** in full screen, the browser itself takes `Esc` and leaves full screen. Chrome allows a program to ask for that key; where it is refused, `P` pauses instead.
+
+## The map of screens
+
+```
+FIRST SCREEN
+ ├─ Continue ──> where you left off (aboard, in flight, or on a world)
+ ├─ Voyage ────> the map, one slider, "Set sail" ──> TRAVELLING ──> arrival
+ ├─ Worlds ────> twelve portraits ──> "Sail to ..." ──> TRAVELLING ──> arrival
+ ├─ Ship ──────> Bridge, Ring, Airlock (spacewalk), Vehicle bay
+ ├─ Vehicles ──> five families
+ ├─ Logbook ───> photographs; each returns you to its moment
+ └─ Settings ──> Realism, Sound, Picture, Controls, Comfort
+```
+
+"New voyage" and the list of saved voyages open from "Continue" by a long press, or by the down arrow.
+
+## Words
+
+| State | What is on the screen | How it comes |
+|---|---|---|
+| Quiet (always the start) | Only the scene. Three small icons, which fade after four seconds of rest | By itself |
+| Readings | A few figures, each with its unit | `Tab`, or the dial icon |
+| Explanation | One short card: "Why ...?". It leads on to formula, then to code | `H`, or the question mark |
+| Alarm | One band: what is wrong, how long you have, what to do. Steady, with a low chime | Only when life is in danger; never in Peaceful mode |
+
+An action such as "sit" or "open" is shown by a small ring upon the object itself, not by a sentence.
+
+## Travelling
+
+This is the heart of the experience, and has its own rules.
+
+- Three cameras, changed with `V`: your own eyes at the window, yourself within the ship, and the ship from outside.
+- Along the foot of the screen, one thin line runs from the world you left to the world you seek. There is no text.
+- What moves is what truly moves: the world behind shrinks to a point, the Sun dwindles or swells, planets drift, the ring turns, sunlight creeps across the hull, and the new world grows from a spark to a globe.
+- The stars do not streak past. They are too distant for that, and the rule of honesty forbids it.
+- `O` takes a photograph and places it in the logbook.
+
+## Controls
+
+| Key | On foot | Floating, spacewalk | Flying | Driving |
+|---|---|---|---|---|
+| `W A S D` | Walk | Push off or thrust | Nose down, left, up, right | Drive and steer |
+| `Q E` | Lean | Roll | Roll | |
+| `Shift` more | Run | Stronger push | More engine | Faster |
+| `C` less, lower | Crouch | Move down | Less engine | Slower |
+| `Space` | Jump | Hold steady | Hold steady | Brake |
+| `T R` | Clip tether, reel in | Clip tether, reel in | | Winch |
+
+Everywhere: `F` use, `V` view, `M` map, `L` logbook, `O` photograph, `B` experiments, `Tab` readings, `H` explain, `,` and `.` slow or quicken time, `Esc` or `P` pause. Every key may be changed. `Ctrl` is avoided, because the browser closes the tab on `Ctrl` + `W`.
+
+## Sound
+
+The simulator asks what lies between you and the source, then filters the sound accordingly.
+
+| Where you are | What reaches you | Reason |
+|---|---|---|
+| Inside the ship | Ventilation, distant pumps, leaves, your steps, slow music | Air at ordinary pressure |
+| Spacewalk | Breath, suit fan, radio; a dull knock when a glove meets the hull | No air outside; sound travels through what you touch |
+| Debris strikes, you inside | A sharp crack through the walls, a hiss if air escapes | Metal carries sound well |
+| Debris strikes, you outside | Silence | Nothing joins your ear to the hull |
+| Mars | A faint, low wind; high notes vanish within metres | Thin carbon dioxide absorbs them, as NASA's Perseverance recorded |
+| Venus, Titan | Deep, heavy, close sounds | Dense air; the exact character is our estimate |
+
+Music is slow and sparse, with silences of a minute or more. It withdraws when something needs attention.
+
+## Colour and type
+
+| Name | Value | Use |
+|---|---|---|
+| Suit orange | `#f0532d` | The one thing to act on; danger |
+| Panel white | `#fbfaf8` | Cards that explain |
+| Night | `#141312` | Instruments over the world |
+| Regolith | `#e9e5df` | Settings |
+| Sky | `#8fb7d6` | "Up" on instruments only |
+
+Marcellus is for names of places and card headings; IBM Plex Sans for all else. Both are free under the Open Font Licence and travel inside the program.
+
+## Comfort
+
+- Width of view from 60 to 100 degrees, no head-bob by default, an optional steady dot at the centre, and an option to hide the turning stars from the ring's windows.
+- Text from 100 to 200 per cent. English first, with all words in one file so that Bangla can follow.
+- Orange never stands alone; a word or a shape says the same.
+- Captions for speech and for sounds that matter. Sudden loud sounds are softened.
+- Everything on the menus can be reached by keyboard alone.
