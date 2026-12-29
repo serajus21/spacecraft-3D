@@ -32,7 +32,7 @@ All by Serajus, 29 December 2026:
 - All ten agreements in section 2 of the plan.
 - D1 to D5 as fixed in section 3 of the plan. The ship is the *Insaloft Spravel*.
 - D6: one full screen that never scrolls; everything reached from the first screen, as in *GTA: San Andreas* or *DLS 26*.
-- Claude may write directly to the `main` branch.
+- All of Claude's commits go to the `main` branch, in every session.
 - D9: Serajus flies the ship; the co-pilot takes over when the seat is left; the voyage may be halted anywhere for a spacewalk. This holds on every route, not only Earth to Mars.
 - D8: an open world in the spirit of *GTA: San Andreas*, set in space. Its rules are in section 5 of the plan.
 - D7: views and travelling matter most. Words are plentiful, but appear only when called for.
