@@ -107,7 +107,7 @@ It is built for weightlessness and would collapse under its own weight.
 | D6 | The shape of the interface | One full screen that never scrolls; everything reached from the first screen |
 | D7 | Words on the screen | Hidden by default, plentiful when called for |
 | D8 | Freedom | An open world: go anywhere, at any time, in any order |
-| D9 | Who flies the ship? | Serajus does. The co-pilot takes over whenever Serajus leaves the seat. The voyage may be halted anywhere, and a spacewalk begun there |
+| D9 | Who flies the ship? | Serajus does. The co-pilot takes over whenever Serajus leaves the seat. The voyage may be halted anywhere, and a spacewalk begun there. This holds on every route |
 
 ---
 
@@ -211,6 +211,8 @@ Travelling is the heart of the experience, so I state plainly what you will see.
 
 ### Your time during a voyage
 
+**This holds for every route,** between any two places and in either direction: Earth to the Moon, Mars to Jupiter, Titan to Enceladus, or the long way home. Mars is only the example.
+
 A voyage is played, not watched. Suppose Mars is to take ten minutes: 259 days pass about 37,300 times faster than life.
 
 | When | What you do |
@@ -229,7 +231,7 @@ The rules:
 4. **You may halt anywhere.** Time returns to its natural pace, you put on the suit, tie the rope and go out. Your ten minutes wait for you.
 5. **A halt is not a standstill.** With the engine off, the ship coasts for ever and needs no fuel to do so. You step out at the same speed as she has, so you float beside her as if both were still. No braking is needed for a spacewalk.
 6. **A visit costs fuel.** To stay beside an asteroid you must match its speed. The planner shows the price and the new arrival date before you decide.
-7. **Encounters are honest.** Asteroids and comets stand where the catalogues place them, and real space is nearly empty. "Honest" shows only what is truly there. "Lively" brings more to meet on the way, and is marked as fiction.
+7. **Encounters are honest.** Asteroids and comets stand where the catalogues place them, and real space is nearly empty. "Honest" shows only what is truly there. "Lively" brings more to meet on the way, and is marked as fiction. The normal setting is "Honest" unless Serajus decides otherwise.
 
 ### The open world
 
@@ -388,7 +390,7 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
 - **4.1 Turning:** 4.1.1 orientation without the "gimbal lock" trap · 4.1.2 thrusters and spinning wheels · 4.1.3 hold steady
 - **4.2 Pushing:** 4.2.1 engine and propellant · 4.2.2 the rocket equation, shown as you spend fuel
 - **4.3 Falling:** 4.3.1 gravity of Sun, planets and moons · 4.3.2 a method of calculation that does not slowly invent energy · 4.3.3 orbits predicted and drawn
-- **4.4 Planning a voyage:** 4.4.1 least-energy routes and departure dates · 4.4.2 faster routes at greater cost · 4.4.3 the planner screen
+- **4.4 Planning a voyage:** 4.4.1 least-energy routes and departure dates · 4.4.2 faster routes at greater cost · 4.4.3 the planner screen · 4.4.4 routes between any two worlds, not only from Earth
 - **4.5 Help at the helm:** 4.5.1 passenger · 4.5.2 co-pilot · 4.5.3 pilot
 - **4.6 Living through a voyage:** 4.6.1 departure, long quiet, arrival, as described in section 5 · 4.6.2 three cameras: window, aboard, outside · 4.6.3 compressed time while you walk about · 4.6.4 slowing itself before events · 4.6.5 the helm passes between you and the co-pilot as you sit or stand · 4.6.6 halt anywhere, then resume · 4.6.7 sightings, and changing course to visit one
 
@@ -449,7 +451,7 @@ Worlds are made by family, so that each new one is mostly data. Each Task ends w
 - **9.7 Earth, and the Sun at a respectful distance**
 - **9.8 Places worth finding:** real landing sites, great sights, and quiet marvels, none of them announced unless you ask
 
-**Done when:** every row of the table in section 5 may be visited.
+**Done when:** every row of the table in section 5 may be visited, and the voyage between any two of them may be flown, halted and walked through as section 5 describes.
 
 ### Stage 10. Danger and repair (medium)
 
