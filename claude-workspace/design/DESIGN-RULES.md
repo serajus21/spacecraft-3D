@@ -24,6 +24,20 @@ It must feel like entering space, not like opening a menu. Serajus rejected the 
 - **It adapts.** The picture lowers its own resolution until it runs smoothly, stops when out of sight, and stands still for those who ask their system for less motion. Without WebGL 2 it falls back to a picture.
 - **One liberty:** the worlds follow one another within seconds, and closer to the ship than any real route would bring them. This is an overture, not the simulation.
 
+## Every page belongs to the same sky
+
+Serajus asked that the inner pages feel like the first (29 December 2026). Therefore:
+
+- The living sky never leaves. Choosing "Worlds" or "Voyage" moves the camera; it does not open a page. Behind Settings, the flight continues, dimmed.
+- Every page has the same three parts and no others: a name at the top, one line of words at the foot, and at most one outlined button above it. No cards, tiles, panels or boxes.
+- **Voyage** is the solar system itself, tilted and turning, with the planets on their true dates and the ship travelling the route.
+- **Worlds** shows one world at a time, large and turning. Choosing another slides it in.
+- **Ship** circles the *Insaloft Spravel*; the place you point to lights up on her hull.
+- **Vehicles** stand on a deck above the world for which each is made.
+- **Logbook** shows one photograph, filling the screen.
+- **Continue** leads to the bridge, in flight.
+- Still pictures remain, for now, in four places: the ring, the spacewalk, the Moon walk, and the logbook. The simulator will replace the first three.
+
 ## Filling the screen
 
 - All sizes derive from one unit: a hundredth of the largest 16:9 picture that fits the window. Scenes fill the remainder at the sides or above and below, so there are no black bars.
@@ -37,9 +51,9 @@ It must feel like entering space, not like opening a menu. Serajus rejected the 
 ```
 THRESHOLD (press any key)
 FIRST SCREEN, always in flight
- ├─ Continue ──> where you left off (aboard, in flight, or on a world)
+ ├─ Continue ──> where you left off (in this picture, the bridge)
  ├─ Voyage ────> the map, one slider, "Set sail" ──> TRAVELLING ──> arrival
- ├─ Worlds ────> twelve portraits ──> "Sail to ..." ──> TRAVELLING ──> arrival
+ ├─ Worlds ────> twelve worlds, one at a time ──> "Sail to ..." ──> TRAVELLING ──> arrival
  ├─ Ship ──────> Bridge, Ring, Airlock (spacewalk), Vehicle bay
  ├─ Vehicles ──> five families
  ├─ Logbook ───> photographs; each returns you to its moment
@@ -48,13 +62,17 @@ FIRST SCREEN, always in flight
 
 "New voyage" and the list of saved voyages open from "Continue" by a long press, or by the down arrow.
 
+## The ship
+
+Four long tanks along a slim spine, swept radiators, one engine far behind the crew, a tapering bow with a dark window. White hull, graphite joints, thin orange bands. No spheres.
+
 ## Words
 
 | State | What is on the screen | How it comes |
 |---|---|---|
 | Quiet (always the start) | Only the scene. Three small icons, which fade after four seconds of rest | By itself |
 | Readings | A few figures, each with its unit | `Tab`, or the dial icon |
-| Explanation | One short card: "Why ...?". It leads on to formula, then to code | `H`, or the question mark |
+| Explanation | A few lines at the left, upon the sky itself: "Why ...?". It leads on to formula, then to code | `H`, or the question mark |
 | Alarm | One band: what is wrong, how long you have, what to do. Steady, with a low chime | Only when life is in danger; never in Peaceful mode |
 
 An action such as "sit" or "open" is shown by a small ring upon the object itself, not by a sentence.
@@ -102,9 +120,7 @@ Music is slow and sparse, with silences of a minute or more. It withdraws when s
 | Name | Value | Use |
 |---|---|---|
 | Suit orange | `#f0532d` | The one thing to act on; danger |
-| Panel white | `#fbfaf8` | Cards that explain |
-| Night | `#141312` | Instruments over the world |
-| Regolith | `#e9e5df` | Settings |
+| White | `#ffffff` | All words, directly upon the sky |
 | Sky | `#8fb7d6` | "Up" on instruments only |
 
 Marcellus is for names of places and card headings; IBM Plex Sans for all else. Both are free under the Open Font Licence and travel inside the program.

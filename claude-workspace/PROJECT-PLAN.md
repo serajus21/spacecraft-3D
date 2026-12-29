@@ -36,6 +36,7 @@ The companions are the [interface design](design/ui-ux-design.html), to be opene
 | Splendid views, and above all the sight of travelling | Stage 2 (first free flight), Stage 4 (the voyage), Stage 12 (finish) |
 | One full screen, no scrolling, all reached from the first screen | Stage 1, and a test for every screen after it |
 | Words only when called for | Stage 1, and a rule for every screen after it |
+| An open world, as in *GTA: San Andreas*, but in space | Section 5 for its rules; Stage 1 (one continuous world), Stage 9 (places to find), Stage 11 (life in it) |
 | Learning throughout | "Why?" cards from Stage 1; completed in Stage 11 |
 | Later: `.deb`, `.rpm`, `.apk` | Stage 13 |
 
@@ -105,6 +106,7 @@ It is built for weightlessness and would collapse under its own weight.
 | D5 | The ship's name | ***Insaloft Spravel*** |
 | D6 | The shape of the interface | One full screen that never scrolls; everything reached from the first screen |
 | D7 | Words on the screen | Hidden by default, plentiful when called for |
+| D8 | Freedom | An open world: go anywhere, at any time, in any order |
 
 ---
 
@@ -113,10 +115,10 @@ It is built for weightlessness and would collapse under its own weight.
 ```
                          ring (you walk on the inside of its rim)
                         ___
-                       /   \
-   engine   tanks     |  |  |
-  <=[###]==(o)(o)=====|==+==|======[ hub ]=====( bridge )>
-           radiators  |  |  |
+   radiators           /   \
+     ____\  four long |  |  |
+  <=[engine]==[=tanks=]==+==|==[ hub ]=======( bridge )>
+     ____/            |  |  |
                        \___/
         <----------- still centre: you float here ----------->
 ```
@@ -128,7 +130,7 @@ It is built for weightlessness and would collapse under its own weight.
 | Ring | Walk, sleep, cook, exercise, tend the garden, sit by a window |
 | Airlock | Put on the suit; begin a spacewalk |
 | Vehicle bay | Choose and board a vehicle |
-| Tanks, radiators, engine | Seen and repaired from outside |
+| Tanks, radiators, engine | Seen and repaired from outside. The tanks are four long cylinders laid along the spine; an earlier design with round tanks was rejected as ungainly |
 
 **Why the ring has the size it has.** To walk in a circle, you must be pushed towards its centre with an acceleration
 
@@ -205,6 +207,19 @@ Travelling is the heart of the experience, so I state plainly what you will see.
 3. **Arrival.** A spark ahead becomes a disc, then a world with clouds, craters or rings. Time slows by itself so that you miss nothing.
 
 **One truth to know beforehand.** The stars will not streak past, as they do in films. The nearest is so remote that crossing the whole solar system scarcely shifts it. Space between the worlds is still. The beauty must therefore come from light, from the ship, from the true Milky Way, and from the worlds drifting and growing, and that is where I shall spend the effort.
+
+### The open world
+
+You may go anywhere, at any time, in any order. No mission is ever compulsory. These rules hold for every stage.
+
+1. **One world, not levels.** Ship, lander, rover, spacewalk and your own two feet share one continuous solar system. You leave a seat, walk to the hatch, step out, and look up to see the very ship you left.
+2. **No invisible walls.** Only physics stops you: fuel, air, heat, gravity. In Free exploration, not even those.
+3. **It remembers.** Your footprints, your parked rover, the flag you planted and the ship in her orbit are where you left them.
+4. **It goes on without you.** Worlds turn, storms gather, comets come and go by the true calendar.
+5. **There is always something to find.** The great sights, the real landing places of Apollo and the Mars rovers, caves, plumes, eclipses seen from other moons.
+6. **There is always something to do, if you wish.** Photograph, measure, collect, repair, race a rover, or simply sit and look.
+
+**The honest difference.** A city game is small and crowded; space is vast and nearly empty. The Moon alone has some 38 million square kilometres of ground. I cannot fill that by hand. So the whole of every world is open, shaped by measurement where it exists and by rule where it does not, and the finest care goes to chosen regions. Time compression carries you across the emptiness between them.
 
 ---
 
@@ -290,6 +305,7 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
   - 1.3.1 Main loop: a) fixed physics steps, b) smooth drawing between steps, c) pause
   - 1.3.2 Input: a) keyboard and mouse, b) changeable keys, c) gamepad
   - 1.3.3 Saving: a) save and restore, b) export to a file you keep
+  - 1.3.4 One continuous world: a) every thing has one true position in one solar system, b) you may leave one vehicle and enter another without a change of scene
 - **1.4 The interface shell**
   - 1.4.1 The first screen: a) fills the display at every shape, b) a living flight past the worlds, as in the design, c) "Press any key" enters full screen, d) seven doors in one line of words
   - 1.4.2 Words on call: a) quiet by default, b) readings with `Tab`, c) explanation with `H`
@@ -407,6 +423,7 @@ Worlds are made by family, so that each new one is mostly data. Each Task ends w
 - **9.5 The giants:** descent into Jupiter, Saturn, Uranus and Neptune
 - **9.6 The edge:** Pluto and beyond
 - **9.7 Earth, and the Sun at a respectful distance**
+- **9.8 Places worth finding:** real landing sites, great sights, and quiet marvels, none of them announced unless you ask
 
 **Done when:** every row of the table in section 5 may be visited.
 

@@ -1,6 +1,6 @@
 # Progress
 
-**Now:** the plan is approved and the decisions are fixed. The interface design was recast at Serajus's request as one full screen, with words hidden until called; Serajus found its first screen too plain; that screen is now a living flight through space, and awaits approval.
+**Now:** the plan is approved and the decisions are fixed. The interface design was recast at Serajus's request as one full screen, with words hidden until called; Serajus found its first screen too plain; that screen became a living flight through space, which Serajus approved. At Serajus's request the ship then lost her round tanks, and every inner page was rebuilt on the same living sky; these two changes await approval.
 **Next:** Stage 1, Task 1.1 (the skeleton), in a new session, on Serajus's word. No simulator code exists yet.
 
 ## Stages
@@ -32,6 +32,8 @@ All by Serajus, 29 December 2026:
 - All ten agreements in section 2 of the plan.
 - D1 to D5 as fixed in section 3 of the plan. The ship is the *Insaloft Spravel*.
 - D6: one full screen that never scrolls; everything reached from the first screen, as in *GTA: San Andreas* or *DLS 26*.
+- Claude may write directly to the `main` branch.
+- D8: an open world in the spirit of *GTA: San Andreas*, set in space. Its rules are in section 5 of the plan.
 - D7: views and travelling matter most. Words are plentiful, but appear only when called for.
 
 ## Changes to the plan
@@ -41,10 +43,12 @@ All by Serajus, 29 December 2026:
 | 29 December 2026 | Free flight (2.6) and the milestone "First Sight" added to Stage 2 | Serajus's chief concern is the sight of travelling; this brings it forward from Stage 4 |
 | 29 December 2026 | Task 1.4 enlarged: full screen, words on call, a test against scrolling | D6 and D7 |
 | 29 December 2026 | First screen redesigned as a live, moving view with a threshold | Serajus wanted it cleaner, vast, always moving, and felt as an entrance into space |
+| 29 December 2026 | Ship reshaped; all inner pages rebuilt on the living sky, without cards | The round tanks looked odd, and the inner pages did not match the first |
+| 29 December 2026 | The open world added: rules, 1.3.4 and 9.8 | D8 |
 | 29 December 2026 | The imaginary engine and other rejected choices removed | D1 to D5 are settled |
 
 ## Known obstacles
 
 - The NASA, JPL and USGS data sites were at first closed to the cloud environment; Serajus opened them on 29 December 2026, and downloads from them now work.
-- The live first screen has been tested only on software graphics, never on a real graphics chip; its smoothness on the laptop is unknown.
+- The living sky has been tested only on software graphics, never on a real graphics chip; its smoothness on the laptop is unknown.
 - The laptop's graphics hardware is unknown. Task 1.2 measures it.
