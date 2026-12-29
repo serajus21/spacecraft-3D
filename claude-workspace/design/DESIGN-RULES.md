@@ -13,18 +13,30 @@ The rest follow:
 4. **One key, one meaning,** whether you walk, float, fly or drive.
 5. **Peace first.** Nothing flashes, ever. Nothing shouts unless life is in danger.
 
+## The first screen
+
+It must feel like entering space, not like opening a menu. Serajus rejected the first version, a still picture with a row of cards, as plain and simple (29 December 2026).
+
+- **You arrive already in flight.** The view is drawn live and never stops. The ship leads; worlds grow from a spark, spread their horizon across the screen, and pass beneath: Earth at sunrise, Mars, Jupiter, Saturn, Neptune, and round again. Each takes about forty seconds.
+- **A threshold.** At first there is only the name and "Press any key". That key enters full screen, and the name withdraws to the top.
+- **No boxes, cards or pictures over the view.** The seven doors are one line of plain words at the foot.
+- **At rest, everything dissolves.** After twelve still seconds only space remains; any movement recalls the words.
+- **It adapts.** The picture lowers its own resolution until it runs smoothly, stops when out of sight, and stands still for those who ask their system for less motion. Without WebGL 2 it falls back to a picture.
+- **One liberty:** the worlds follow one another within seconds, and closer to the ship than any real route would bring them. This is an overture, not the simulation.
+
 ## Filling the screen
 
 - All sizes derive from one unit: a hundredth of the largest 16:9 picture that fits the window. Scenes fill the remainder at the sides or above and below, so there are no black bars.
 - Tested shapes: 1366 × 768, 1024 × 768, 2560 × 1080, a phone held sideways (844 × 390), and a narrow side panel (720 × 900). A new screen must pass all five without scrolling or spilling over.
 - If a list will not fit, it is divided into tabs or steps. It is never made to scroll.
-- **A browser's restriction:** a page may enter full screen only after a click or key press. The simulator therefore does so when "Continue" or "New voyage" is chosen.
+- **A browser's restriction:** a page may enter full screen only after a click or key press. The simulator therefore does so at "Press any key".
 - **Another:** in full screen, the browser itself takes `Esc` and leaves full screen. Chrome allows a program to ask for that key; where it is refused, `P` pauses instead.
 
 ## The map of screens
 
 ```
-FIRST SCREEN
+THRESHOLD (press any key)
+FIRST SCREEN, always in flight
  ├─ Continue ──> where you left off (aboard, in flight, or on a world)
  ├─ Voyage ────> the map, one slider, "Set sail" ──> TRAVELLING ──> arrival
  ├─ Worlds ────> twelve portraits ──> "Sail to ..." ──> TRAVELLING ──> arrival

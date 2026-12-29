@@ -291,7 +291,7 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
   - 1.3.2 Input: a) keyboard and mouse, b) changeable keys, c) gamepad
   - 1.3.3 Saving: a) save and restore, b) export to a file you keep
 - **1.4 The interface shell**
-  - 1.4.1 The first screen: a) fills the display at every shape, b) enters full screen on the first click, c) seven doors to everything else
+  - 1.4.1 The first screen: a) fills the display at every shape, b) a living flight past the worlds, as in the design, c) "Press any key" enters full screen, d) seven doors in one line of words
   - 1.4.2 Words on call: a) quiet by default, b) readings with `Tab`, c) explanation with `H`
   - 1.4.3 Settings in five tabs: a) built, b) saved
   - 1.4.4 An automatic test that no screen ever scrolls or spills over
