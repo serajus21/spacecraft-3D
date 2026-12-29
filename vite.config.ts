@@ -12,5 +12,6 @@ export default defineConfig(({ mode }) => ({
     emptyOutDir: false,
     rollupOptions: { input: mode === 'measure' ? 'measure.html' : 'index.html' },
   },
-  test: { include: ['tests/**/*.test.ts'] },
+  // Three browser pages at a time, so that an ordinary laptop is not overwhelmed.
+  test: { include: ['tests/**/*.test.ts'], maxConcurrency: 3 },
 }));

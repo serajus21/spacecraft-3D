@@ -2,7 +2,19 @@
 
 A realistic 3D simulator of a spacecraft and the solar system, made for learning. The plan and the progress are in [`claude-workspace/`](claude-workspace/README.md).
 
-At present it shows one thing: the ring of the *Insaloft Spravel*, turning four times a minute in sunlight.
+At present it holds the first screen, always in flight; the shell of every page; and a training yard above Earth, behind "Continue", where you may fly a cube and a sled, step outside, and board either. The worlds and stars are still imagined; the true sky comes in Stage 2.
+
+| In the yard | Key |
+|---|---|
+| Turn the craft; or, floating, push yourself about | `W A S D` |
+| Roll | `Q E` |
+| More engine, less engine | `Shift`, `C` |
+| Come to rest | `Space` |
+| Leave the craft, or board the one marked by a small ring | `F` |
+| Look about; change the view | Mouse; `V` |
+| Readings; explanation; pause | `Tab`; `H`; `Esc` or `P` |
+
+Every key but `Esc` may be changed in Settings, and a gamepad works too.
 
 ## To open it
 
@@ -32,7 +44,7 @@ This part needs Node.js, the program that runs JavaScript outside a browser. Deb
 |---|---|
 | `sudo apt install nodejs npm` | Installs Node.js, and `npm`, which fetches the libraries we use |
 | `npm ci` | Downloads those libraries into `node_modules/` (about 125 MB), in exactly the versions listed in `package-lock.json`, so that your copy and mine are identical |
-| `npm test` | Runs every physics test |
+| `npm test` | Runs every test: the physics, and then the finished file itself, which it opens in Chrome and works with real keys. Run `npm run build` first |
 | `npm run check` | Reads all the code for mistakes of type, without running it |
 | `npm run dev` | Shows the program at a local address, and refreshes it whenever you save a file. `Ctrl` + `C` stops it |
 | `npm run build` | Checks the code, then packs everything into single files: `play/index.html` and `play/measure.html` |

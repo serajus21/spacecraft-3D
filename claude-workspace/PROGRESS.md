@@ -1,14 +1,14 @@
 # Progress
 
-**Now:** Stage 1, Task 1.2 is complete and awaits Serajus's approval. The laptop is measured, and the Low, Medium and High levels are set in section 6 of the plan.
-**Next:** after approval, Task 1.3, the beating heart: main loop, input, saving, one continuous world.
+**Now:** Stage 1 is built. Tasks 1.3 and 1.4 await Serajus's approval. Open `play/index.html`.
+**Next:** after approval, Stage 2, Task 2.1: vast numbers.
 
 ## Stages
 
 | Stage | State |
 |---|---|
 | 0. Plan and interface design | Complete, approved 29 December 2026 |
-| 1. Foundations | In hand: 1.1 approved 29 December 2026; 1.2 built, awaiting approval |
+| 1. Foundations | In hand: 1.1 approved 29 December 2026; 1.2 approved 29 December 2026; 1.3 and 1.4 built, awaiting approval |
 | 2. The true sky | Not started |
 | 3. Aboard the ship | Not started |
 | 4. Flight | Not started |
@@ -52,9 +52,15 @@ All by Serajus, 29 December 2026:
 | 29 December 2026 | Task 1.1: delivery settled as one file, `play/index.html`, opened by double-click | Nothing to install. Browsers refuse to load separate files from a page opened from the disk, so when the planet maps arrive in Stage 2 this must be revisited, probably with a small local server |
 | 29 December 2026 | Rapier and `astronomy-engine` not yet installed | Each will be added, at a pinned version, in the Task that first uses it |
 | 29 December 2026 | Task 1.2: smoothness target raised to about 60 pictures a second on this laptop; three picture levels set | The laptop proved stronger than the plan had assumed |
+| 29 December 2026 | Task 1.3: the cube flies in a training yard above Earth, with a second craft and a floating figure | 1.3.4 asks that one may leave a vehicle and enter another; that needs two |
+| 29 December 2026 | Task 1.3: a simple floating origin is already in place, and lost digits are carried from step to step | Without them the yard would tremble, and slow drifts would be rounded away. Task 2.1 still has to prove it at Neptune's distance |
+| 29 December 2026 | Task 1.4: Worlds, Ship and Vehicles open as in the design, but nothing can be boarded or sailed to from them. Voyage and Logbook say in which stage they open | Their contents belong to later stages |
+| 29 December 2026 | Task 1.4: the helm choice "Passenger" is left out until Stage 4 | The ship cannot yet fly herself |
 
 ## Known obstacles
 
 - The NASA, JPL and USGS data sites were at first closed to the cloud environment; Serajus opened them on 29 December 2026, and downloads from them now work.
 - Serajus confirmed on 29 December 2026 that the living sky opens and works on the laptop. The smoothness of that design has not itself been measured; Task 1.2 measured other scenes.
+- Tasks 1.3 and 1.4 have run only on a machine without graphics hardware. Their smoothness on the laptop is not yet known.
+- The yard has no gravity and no collisions yet. The planets' maps and the stars are imagined until Stage 2.
 - The laptop has Intel Iris Xe graphics. It holds 60 pictures a second at 1920 × 1080 with 500,000 triangles. Slowing from heat in long sessions is not yet tested.
