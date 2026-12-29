@@ -24,6 +24,16 @@ It must feel like entering space, not like opening a menu. Serajus rejected the 
 - **It adapts.** The picture lowers its own resolution until it runs smoothly, stops when out of sight, and stands still for those who ask their system for less motion. Without WebGL 2 it falls back to a picture.
 - **One liberty:** the worlds follow one another within seconds, and closer to the ship than any real route would bring them. This is an overture, not the simulation.
 
+## Never dark, never stuck
+
+A dark, stuttering opening reached Serajus on 29 December 2026. These rules come from it, and bind the simulator as well as the design.
+
+- A finished picture is on the screen from the first instant. The living view replaces it only after it has truly drawn.
+- Nothing heavy happens in one instant. Planet maps are painted beforehand and stored; programs are prepared behind the first picture.
+- Time never runs backwards. A step of time is never below zero, whatever the browser's clock says. (One such step had turned the camera's position into "not a number", and the screen stayed black.)
+- If a position is ever not a number, it is set anew at once. If the graphics connection is lost, the picture returns, and then the view.
+- Every release is tested against these faults on purpose: a backwards clock, a lost connection, hurried page-changing, and darkness at any point.
+
 ## Every page belongs to the same sky
 
 Serajus asked that the inner pages feel like the first (29 December 2026). Therefore:

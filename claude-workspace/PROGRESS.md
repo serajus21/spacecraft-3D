@@ -45,6 +45,7 @@ All by Serajus, 29 December 2026:
 | 29 December 2026 | First screen redesigned as a live, moving view with a threshold | Serajus wanted it cleaner, vast, always moving, and felt as an entrance into space |
 | 29 December 2026 | Ship reshaped; all inner pages rebuilt on the living sky, without cards | The round tanks looked odd, and the inner pages did not match the first |
 | 29 December 2026 | The open world added: rules, 1.3.4 and 9.8 | D8 |
+| 29 December 2026 | Dark first page and freezing repaired; the rules "Never dark, never stuck" added | Serajus reported the fault; Claude had seen a sign of it in testing and wrongly dismissed it |
 | 29 December 2026 | The imaginary engine and other rejected choices removed | D1 to D5 are settled |
 
 ## Known obstacles
