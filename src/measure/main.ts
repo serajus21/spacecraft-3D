@@ -83,8 +83,9 @@ async function run(renderer: WebGLRenderer, trial: Trial, reduced: boolean, prog
       progress((now - start) / (WARM_UP + WATCH + COST_TIME));
     }
 
-    // Cost: the screen never shows more pictures than its own rate, which hides spare strength.
-    // So we time each picture itself. Reading one point back forces the hardware to finish first.
+    // Cost: one picture drawn quite alone. Reading one point back forces the hardware to finish first.
+    // This adds up the work of the processor and of the graphics hardware, which normally overlap,
+    // so it overstates the time between pictures. Judge smoothness by the gaps, not by this.
     const costs: number[] = [];
     const costFrom = now;
     while ((now - costFrom < COST_TIME || costs.length < 3) && !lost) {
@@ -120,7 +121,7 @@ function hardwareName(gl: WebGLRenderingContext | WebGL2RenderingContext): strin
 function table(results: readonly Result[]): HTMLTableElement {
   const sheet = document.createElement('table');
   const rows = [
-    ['Load', 'Size', 'Pictures a second', 'In the slowest moments', 'Time for one picture', 'Graphics memory (computed)'],
+    ['Load', 'Size', 'Pictures a second', 'In the slowest moments', 'Time, one by one', 'Graphics memory (computed)'],
     ...results.map((r) => [r.load, `${r.width} × ${r.height}`, r.average.toFixed(0), r.slowest.toFixed(0),
       `${r.cost.toFixed(1)} ms`, `${r.megabytes.toFixed(0)} MB`]),
   ];
@@ -193,7 +194,7 @@ async function measure(): Promise<void> {
   if (trouble) facts.push(trouble);
 
   const text = ['Spacecraft-3D measurement 1', ...facts,
-    'load | size | average per second | slowest per second | ms per picture | graphics MB (computed)',
+    'load | size | average per second | slowest per second | ms per picture, one by one | graphics MB (computed)',
     ...results.map((r) => [r.load, `${r.width}x${r.height}`, r.average.toFixed(1), r.slowest.toFixed(1),
       r.cost.toFixed(1), r.megabytes.toFixed(0)].join(' | ')),
     navigator.userAgent].join('\n');

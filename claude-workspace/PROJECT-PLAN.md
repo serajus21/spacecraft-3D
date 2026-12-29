@@ -292,11 +292,11 @@ The simulation knows nothing of the graphics. It can therefore be tested alone, 
 
 ### Limits we shall hold to
 
-These are my starting targets, to be corrected by the measurements of Task 1.2.
+Corrected on 29 December 2026 by the measurements of Task 1.2, given below.
 
 | | Target |
 |---|---|
-| Smoothness | At least 30 pictures a second on ordinary built-in graphics. The view fills the screen; if need be it is drawn at 1280 × 720 and enlarged, while words stay sharp |
+| Smoothness | On Serajus's laptop, about 60 pictures a second, and never below 30 even in the slowest moments. On weaker computers, at least 30. The view fills the screen; if need be it is drawn at 1280 × 720 and enlarged, while words stay sharp |
 | Fit | No scrolling at any of the five screen shapes in the design rules, checked by an automatic test |
 | Memory | Under 1.2 GB for the browser tab |
 | First download | Under 15 MB |
@@ -304,6 +304,34 @@ These are my starting targets, to be corrected by the measurements of Task 1.2.
 | After first loading | Works without the internet |
 
 ### Your computer
+
+**Measured on 29 December 2026** with `play/measure.html` in Chrome 159: Intel Iris Xe graphics (built into the processor), a screen of 1920 × 1080 renewed about 60 times a second, and 8 processor threads.
+
+| Load | Size | Pictures a second | In the slowest twentieth |
+|---|---|---|---|
+| Light: 60 objects, 77,000 triangles | 1280 × 720 | 58.8 | 40.9 |
+| Light | 1920 × 1080 | 60.2 | 59.9 |
+| Middle: 250 objects, 500,000 triangles | 1280 × 720 | 60.0 | 56.2 |
+| Middle | 1920 × 1080 | 60.0 | 56.2 |
+| Heavy: 700 objects, 2,016,000 triangles | 1280 × 720 | 58.8 | 40.9 |
+| Heavy | 1920 × 1080 | 45.2 | 26.4 |
+
+The Heavy load at full size falls below 30 in its slowest moments, and so is refused. The three levels are these:
+
+| | Low | Medium | High |
+|---|---|---|---|
+| Picture drawn at, at most | 1280 × 720 | 1920 × 1080 | 1920 × 1080 |
+| Objects in view | 60 | 60 | 250 |
+| Triangles in view | 80,000 | 80,000 | 500,000 |
+| Width of a world's map | 2,048 points | 2,048 points | 4,096 points |
+| Steps through the air | 6 | 6 | 12 |
+| Shadow map | 1,024 points | 1,024 points | 2,048 points |
+| Measured on this laptop | 58.8 | 60.2 | 60.0 |
+
+- **High is the starting level on this laptop.** Low is meant for weaker computers, on none of which it has been tried.
+- These are budgets for a whole scene. If a scene exceeds its budget, the scene is changed, or it is measured anew.
+- At every level the picture lowers its own size when it falters, as the design rules require.
+- **What the test does not show:** each load ran for a few seconds, so slowing from heat in a long session is unknown. Physics and sound were absent. Graphics memory was tried only up to a computed 158 MB, and built-in graphics share the laptop's 8 GB with everything else. The levels are therefore checked again at the end of Stage 2, on real scenes.
 
 Debian 13 supplies Node.js 20.19. That is sufficient for the build tool, but the current test tool demands version 22.12 or later. You will need neither merely to *play*: I shall provide a finished build that opens in the browser, and Task 1.1 settles the simplest way to deliver it.
 
@@ -325,7 +353,7 @@ I give no dates, for I have nothing yet on which to base them. Relative size is 
   - 1.1.3 Delivery to you: a) finished build, b) simplest way to open it on Debian 13, c) each command explained
 - **1.2 Measure your laptop**
   - 1.2.1 A test page: a) names your graphics hardware, b) draws three increasing loads, c) reports smoothness and memory
-  - 1.2.2 Set the Low, Medium and High picture levels from your results
+  - 1.2.2 Set the Low, Medium and High picture levels from your results (recorded in section 6)
 - **1.3 The beating heart**
   - 1.3.1 Main loop: a) fixed physics steps, b) smooth drawing between steps, c) pause
   - 1.3.2 Input: a) keyboard and mouse, b) changeable keys, c) gamepad
