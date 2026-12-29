@@ -1,13 +1,13 @@
 # Progress
 
-**Now:** the plan is approved and the decisions are fixed. The interface design was recast at Serajus's request as one full screen, with words hidden until called; Serajus found its first screen too plain; that screen became a living flight through space, which Serajus approved. At Serajus's request the ship then lost her round tanks, and every inner page was rebuilt on the same living sky; these two changes await approval.
-**Next:** Stage 1, Task 1.1 (the skeleton), in a new session, on Serajus's word. No simulator code exists yet.
+**Now:** Stage 0 is complete. Serajus has approved the plan, the decisions and the whole interface design, including the reshaped ship and the inner pages.
+**Next:** Stage 1, Task 1.1 (the skeleton), in a new session. Serajus has given the word. No simulator code exists yet.
 
 ## Stages
 
 | Stage | State |
 |---|---|
-| 0. Plan and interface design | Plan approved 29 December 2026; revised design shown the same day |
+| 0. Plan and interface design | Complete, approved 29 December 2026 |
 | 1. Foundations | Not started |
 | 2. The true sky | Not started |
 | 3. Aboard the ship | Not started |
