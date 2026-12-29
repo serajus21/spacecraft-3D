@@ -1,14 +1,14 @@
 # Progress
 
-**Now:** Stage 1, Task 1.1 (the skeleton) is built and awaits Serajus's approval. Open `play/index.html`: the ship's ring should be turning.
-**Next:** after approval, Task 1.2, which measures the laptop.
+**Now:** Stage 1, Task 1.2. The test page (1.2.1) is built: `play/measure.html`. It awaits a run on Serajus's laptop.
+**Next:** set the Low, Medium and High picture levels from those results (1.2.2), write the figures in the plan, and ask for approval.
 
 ## Stages
 
 | Stage | State |
 |---|---|
 | 0. Plan and interface design | Complete, approved 29 December 2026 |
-| 1. Foundations | In hand: 1.1 built, awaiting approval |
+| 1. Foundations | In hand: 1.1 approved 29 December 2026; 1.2 half done |
 | 2. The true sky | Not started |
 | 3. Aboard the ship | Not started |
 | 4. Flight | Not started |

@@ -1,6 +1,6 @@
 {
   "name": "spacecraft-3d",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A realistic 3D simulator of a spacecraft and the solar system, made for learning",
   "private": true,
   "type": "module",
@@ -11,7 +11,7 @@
     "dev": "vite",
     "check": "tsc -p src/simulation && tsc",
     "test": "vitest run",
-    "build": "npm run check && vite build"
+    "build": "npm run check && vite build && vite build --mode measure"
   },
   "dependencies": {
     "three": "0.188.0"

@@ -14,6 +14,8 @@ xdg-open play/index.html
 
 `xdg-open` asks Debian to open a file with whichever program you have chosen for its kind; for a web page, that is your browser.
 
+To measure what your computer can draw, open `play/measure.html` in the same way. It takes about a minute.
+
 To fetch the newest version first:
 
 ```bash
@@ -33,6 +35,6 @@ This part needs Node.js, the program that runs JavaScript outside a browser. Deb
 | `npm test` | Runs every physics test |
 | `npm run check` | Reads all the code for mistakes of type, without running it |
 | `npm run dev` | Shows the program at a local address, and refreshes it whenever you save a file. `Ctrl` + `C` stops it |
-| `npm run build` | Checks the code, then packs everything into the single file `play/index.html` |
+| `npm run build` | Checks the code, then packs everything into single files: `play/index.html` and `play/measure.html` |
 
 The parts of the program are described in [`src/README.md`](src/README.md).
